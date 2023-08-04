@@ -1,4 +1,4 @@
-It's overwhelming to see your baby entering a milestone of taking solids. Starting solids is indeed an exciting time for your baby. There are a number of choices to feed them sold; however, a [***baby fresh fruit pacifier**](https://totntales.com/) certainly makes the process a little easier for the baby.
+It's overwhelming to see your baby entering a milestone of taking solids. Starting solids is indeed an exciting time for your baby. There are a number of choices to feed them sold; however, a [**baby fresh fruit pacifier**](https://totntales.com/) certainly makes the process a little easier for the baby.
 
 Well, babies respond differently to solids and various tastes of fruits and vegetables. A fruit pacifier is a smart and convenient way to feed them the right nutrition as directed by the doctors.
 
